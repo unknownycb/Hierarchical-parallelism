@@ -1,0 +1,614 @@
+{
+  "protocol": {
+    "description": "oracle 25-frame stage start/goal -> one no-physical LEAP 25-step plan",
+    "goal_offset": 25,
+    "eval_budget": 25,
+    "min_block_distance": 0.08,
+    "planner": "no_physical_state LEAP",
+    "number_of_oracle_failure_tasks": 30,
+    "stage_selection": "all four 25-frame stages of every oracle failure"
+  },
+  "summary": {
+    "source_oracle_failures": 30,
+    "stage_intervals_total": 120,
+    "selected_stage_intervals": 63,
+    "min_block_distance": 0.08,
+    "success_rate": 88.88888888888889,
+    "successes": 56,
+    "num_eval": 63,
+    "by_stage": {
+      "stage1": {
+        "n": 11,
+        "successes": 8,
+        "success_rate": 72.72727272727273
+      },
+      "stage2": {
+        "n": 26,
+        "successes": 23,
+        "success_rate": 88.46153846153845
+      },
+      "stage3": {
+        "n": 17,
+        "successes": 16,
+        "success_rate": 94.11764705882352
+      },
+      "stage4": {
+        "n": 9,
+        "successes": 9,
+        "success_rate": 100.0
+      }
+    },
+    "plan_time_s": 5.532978730276227,
+    "plan_time_per_stage_s": 0.08782505921073376,
+    "wall_s": 297.4051952222362
+  },
+  "stages": [
+    {
+      "task_index": 1,
+      "episode": 290,
+      "task_start": 37,
+      "stage": 4,
+      "stage_start": 112,
+      "block_goal_distance": 0.29029026761993754,
+      "success": true
+    },
+    {
+      "task_index": 4,
+      "episode": 648,
+      "task_start": 5,
+      "stage": 2,
+      "stage_start": 30,
+      "block_goal_distance": 0.23508943501275323,
+      "success": true
+    },
+    {
+      "task_index": 4,
+      "episode": 648,
+      "task_start": 5,
+      "stage": 3,
+      "stage_start": 55,
+      "block_goal_distance": 0.12223440572672417,
+      "success": true
+    },
+    {
+      "task_index": 5,
+      "episode": 740,
+      "task_start": 40,
+      "stage": 1,
+      "stage_start": 40,
+      "block_goal_distance": 0.19192804162624635,
+      "success": true
+    },
+    {
+      "task_index": 5,
+      "episode": 740,
+      "task_start": 40,
+      "stage": 4,
+      "stage_start": 115,
+      "block_goal_distance": 0.22366348811030956,
+      "success": true
+    },
+    {
+      "task_index": 8,
+      "episode": 1626,
+      "task_start": 0,
+      "stage": 2,
+      "stage_start": 25,
+      "block_goal_distance": 0.3241796446605487,
+      "success": true
+    },
+    {
+      "task_index": 8,
+      "episode": 1626,
+      "task_start": 0,
+      "stage": 3,
+      "stage_start": 50,
+      "block_goal_distance": 0.28301258479575414,
+      "success": true
+    },
+    {
+      "task_index": 13,
+      "episode": 2963,
+      "task_start": 8,
+      "stage": 2,
+      "stage_start": 33,
+      "block_goal_distance": 0.47390671728272526,
+      "success": false
+    },
+    {
+      "task_index": 13,
+      "episode": 2963,
+      "task_start": 8,
+      "stage": 3,
+      "stage_start": 58,
+      "block_goal_distance": 0.1720402625039698,
+      "success": false
+    },
+    {
+      "task_index": 14,
+      "episode": 2974,
+      "task_start": 2,
+      "stage": 2,
+      "stage_start": 27,
+      "block_goal_distance": 0.25019949774145284,
+      "success": true
+    },
+    {
+      "task_index": 14,
+      "episode": 2974,
+      "task_start": 2,
+      "stage": 3,
+      "stage_start": 52,
+      "block_goal_distance": 0.23202472631816207,
+      "success": true
+    },
+    {
+      "task_index": 24,
+      "episode": 3667,
+      "task_start": 2,
+      "stage": 2,
+      "stage_start": 27,
+      "block_goal_distance": 0.2434860146429642,
+      "success": true
+    },
+    {
+      "task_index": 24,
+      "episode": 3667,
+      "task_start": 2,
+      "stage": 3,
+      "stage_start": 52,
+      "block_goal_distance": 0.2542340621355502,
+      "success": true
+    },
+    {
+      "task_index": 27,
+      "episode": 3772,
+      "task_start": 11,
+      "stage": 2,
+      "stage_start": 36,
+      "block_goal_distance": 0.10921198632562039,
+      "success": true
+    },
+    {
+      "task_index": 28,
+      "episode": 3772,
+      "task_start": 15,
+      "stage": 1,
+      "stage_start": 15,
+      "block_goal_distance": 0.11806331520121159,
+      "success": false
+    },
+    {
+      "task_index": 28,
+      "episode": 3772,
+      "task_start": 15,
+      "stage": 2,
+      "stage_start": 40,
+      "block_goal_distance": 0.15040191842001108,
+      "success": true
+    },
+    {
+      "task_index": 32,
+      "episode": 4567,
+      "task_start": 32,
+      "stage": 1,
+      "stage_start": 32,
+      "block_goal_distance": 0.13991524205240466,
+      "success": true
+    },
+    {
+      "task_index": 32,
+      "episode": 4567,
+      "task_start": 32,
+      "stage": 2,
+      "stage_start": 57,
+      "block_goal_distance": 0.14312857308223068,
+      "success": true
+    },
+    {
+      "task_index": 32,
+      "episode": 4567,
+      "task_start": 32,
+      "stage": 4,
+      "stage_start": 107,
+      "block_goal_distance": 0.2449195601108412,
+      "success": true
+    },
+    {
+      "task_index": 34,
+      "episode": 5071,
+      "task_start": 12,
+      "stage": 1,
+      "stage_start": 12,
+      "block_goal_distance": 0.1279812795007523,
+      "success": false
+    },
+    {
+      "task_index": 34,
+      "episode": 5071,
+      "task_start": 12,
+      "stage": 2,
+      "stage_start": 37,
+      "block_goal_distance": 0.10651871455914612,
+      "success": false
+    },
+    {
+      "task_index": 37,
+      "episode": 5339,
+      "task_start": 14,
+      "stage": 1,
+      "stage_start": 14,
+      "block_goal_distance": 0.17576249558498147,
+      "success": false
+    },
+    {
+      "task_index": 37,
+      "episode": 5339,
+      "task_start": 14,
+      "stage": 2,
+      "stage_start": 39,
+      "block_goal_distance": 0.28433061651388675,
+      "success": true
+    },
+    {
+      "task_index": 45,
+      "episode": 5872,
+      "task_start": 9,
+      "stage": 2,
+      "stage_start": 34,
+      "block_goal_distance": 0.26446019426599376,
+      "success": true
+    },
+    {
+      "task_index": 45,
+      "episode": 5872,
+      "task_start": 9,
+      "stage": 3,
+      "stage_start": 59,
+      "block_goal_distance": 0.10320556498683942,
+      "success": true
+    },
+    {
+      "task_index": 47,
+      "episode": 6270,
+      "task_start": 4,
+      "stage": 2,
+      "stage_start": 29,
+      "block_goal_distance": 0.39994425890879415,
+      "success": true
+    },
+    {
+      "task_index": 47,
+      "episode": 6270,
+      "task_start": 4,
+      "stage": 3,
+      "stage_start": 54,
+      "block_goal_distance": 0.19557493472823495,
+      "success": true
+    },
+    {
+      "task_index": 49,
+      "episode": 6483,
+      "task_start": 36,
+      "stage": 1,
+      "stage_start": 36,
+      "block_goal_distance": 0.40048956093824994,
+      "success": true
+    },
+    {
+      "task_index": 49,
+      "episode": 6483,
+      "task_start": 36,
+      "stage": 4,
+      "stage_start": 111,
+      "block_goal_distance": 0.25191190073328146,
+      "success": true
+    },
+    {
+      "task_index": 50,
+      "episode": 6553,
+      "task_start": 1,
+      "stage": 2,
+      "stage_start": 26,
+      "block_goal_distance": 0.38511266552096185,
+      "success": true
+    },
+    {
+      "task_index": 50,
+      "episode": 6553,
+      "task_start": 1,
+      "stage": 3,
+      "stage_start": 51,
+      "block_goal_distance": 0.30524995567867236,
+      "success": true
+    },
+    {
+      "task_index": 57,
+      "episode": 6891,
+      "task_start": 1,
+      "stage": 2,
+      "stage_start": 26,
+      "block_goal_distance": 0.2456825955865946,
+      "success": true
+    },
+    {
+      "task_index": 57,
+      "episode": 6891,
+      "task_start": 1,
+      "stage": 3,
+      "stage_start": 51,
+      "block_goal_distance": 0.20589843508627056,
+      "success": true
+    },
+    {
+      "task_index": 58,
+      "episode": 6991,
+      "task_start": 30,
+      "stage": 1,
+      "stage_start": 30,
+      "block_goal_distance": 0.41815209133196335,
+      "success": true
+    },
+    {
+      "task_index": 58,
+      "episode": 6991,
+      "task_start": 30,
+      "stage": 2,
+      "stage_start": 55,
+      "block_goal_distance": 0.12142892615114159,
+      "success": true
+    },
+    {
+      "task_index": 58,
+      "episode": 6991,
+      "task_start": 30,
+      "stage": 4,
+      "stage_start": 105,
+      "block_goal_distance": 0.23466114909129143,
+      "success": true
+    },
+    {
+      "task_index": 59,
+      "episode": 7012,
+      "task_start": 8,
+      "stage": 2,
+      "stage_start": 33,
+      "block_goal_distance": 0.38267452637250843,
+      "success": false
+    },
+    {
+      "task_index": 59,
+      "episode": 7012,
+      "task_start": 8,
+      "stage": 3,
+      "stage_start": 58,
+      "block_goal_distance": 0.11372863210497029,
+      "success": true
+    },
+    {
+      "task_index": 71,
+      "episode": 7670,
+      "task_start": 28,
+      "stage": 1,
+      "stage_start": 28,
+      "block_goal_distance": 0.3674759705376834,
+      "success": true
+    },
+    {
+      "task_index": 71,
+      "episode": 7670,
+      "task_start": 28,
+      "stage": 2,
+      "stage_start": 53,
+      "block_goal_distance": 0.2544758875629625,
+      "success": true
+    },
+    {
+      "task_index": 71,
+      "episode": 7670,
+      "task_start": 28,
+      "stage": 4,
+      "stage_start": 103,
+      "block_goal_distance": 0.20707854103685577,
+      "success": true
+    },
+    {
+      "task_index": 77,
+      "episode": 8235,
+      "task_start": 36,
+      "stage": 1,
+      "stage_start": 36,
+      "block_goal_distance": 0.258503075779398,
+      "success": true
+    },
+    {
+      "task_index": 77,
+      "episode": 8235,
+      "task_start": 36,
+      "stage": 2,
+      "stage_start": 61,
+      "block_goal_distance": 0.0835226029598007,
+      "success": true
+    },
+    {
+      "task_index": 77,
+      "episode": 8235,
+      "task_start": 36,
+      "stage": 4,
+      "stage_start": 111,
+      "block_goal_distance": 0.2551804676623294,
+      "success": true
+    },
+    {
+      "task_index": 78,
+      "episode": 8237,
+      "task_start": 3,
+      "stage": 2,
+      "stage_start": 28,
+      "block_goal_distance": 0.24794964579832993,
+      "success": true
+    },
+    {
+      "task_index": 78,
+      "episode": 8237,
+      "task_start": 3,
+      "stage": 3,
+      "stage_start": 53,
+      "block_goal_distance": 0.22270092864151533,
+      "success": true
+    },
+    {
+      "task_index": 79,
+      "episode": 8300,
+      "task_start": 2,
+      "stage": 2,
+      "stage_start": 27,
+      "block_goal_distance": 0.20087020471245712,
+      "success": true
+    },
+    {
+      "task_index": 79,
+      "episode": 8300,
+      "task_start": 2,
+      "stage": 3,
+      "stage_start": 52,
+      "block_goal_distance": 0.2012914598378777,
+      "success": true
+    },
+    {
+      "task_index": 82,
+      "episode": 8426,
+      "task_start": 0,
+      "stage": 2,
+      "stage_start": 25,
+      "block_goal_distance": 0.338710188458404,
+      "success": true
+    },
+    {
+      "task_index": 82,
+      "episode": 8426,
+      "task_start": 0,
+      "stage": 3,
+      "stage_start": 50,
+      "block_goal_distance": 0.25544560760847473,
+      "success": true
+    },
+    {
+      "task_index": 87,
+      "episode": 8932,
+      "task_start": 3,
+      "stage": 2,
+      "stage_start": 28,
+      "block_goal_distance": 0.29181285004473095,
+      "success": true
+    },
+    {
+      "task_index": 87,
+      "episode": 8932,
+      "task_start": 3,
+      "stage": 3,
+      "stage_start": 53,
+      "block_goal_distance": 0.23491284537437512,
+      "success": true
+    },
+    {
+      "task_index": 89,
+      "episode": 9000,
+      "task_start": 39,
+      "stage": 1,
+      "stage_start": 39,
+      "block_goal_distance": 0.46488942171245906,
+      "success": true
+    },
+    {
+      "task_index": 89,
+      "episode": 9000,
+      "task_start": 39,
+      "stage": 4,
+      "stage_start": 114,
+      "block_goal_distance": 0.1544126462866844,
+      "success": true
+    },
+    {
+      "task_index": 90,
+      "episode": 9078,
+      "task_start": 9,
+      "stage": 2,
+      "stage_start": 34,
+      "block_goal_distance": 0.14056164835980262,
+      "success": true
+    },
+    {
+      "task_index": 90,
+      "episode": 9078,
+      "task_start": 9,
+      "stage": 3,
+      "stage_start": 59,
+      "block_goal_distance": 0.08695849761945856,
+      "success": true
+    },
+    {
+      "task_index": 92,
+      "episode": 9116,
+      "task_start": 4,
+      "stage": 2,
+      "stage_start": 29,
+      "block_goal_distance": 0.22149661167241594,
+      "success": true
+    },
+    {
+      "task_index": 92,
+      "episode": 9116,
+      "task_start": 4,
+      "stage": 3,
+      "stage_start": 54,
+      "block_goal_distance": 0.21185466606043135,
+      "success": true
+    },
+    {
+      "task_index": 94,
+      "episode": 9139,
+      "task_start": 1,
+      "stage": 2,
+      "stage_start": 26,
+      "block_goal_distance": 0.3318135412822126,
+      "success": true
+    },
+    {
+      "task_index": 94,
+      "episode": 9139,
+      "task_start": 1,
+      "stage": 3,
+      "stage_start": 51,
+      "block_goal_distance": 0.25891509840728766,
+      "success": true
+    },
+    {
+      "task_index": 95,
+      "episode": 9139,
+      "task_start": 34,
+      "stage": 1,
+      "stage_start": 34,
+      "block_goal_distance": 0.2566247129309501,
+      "success": true
+    },
+    {
+      "task_index": 95,
+      "episode": 9139,
+      "task_start": 34,
+      "stage": 2,
+      "stage_start": 59,
+      "block_goal_distance": 0.10542232230380531,
+      "success": true
+    },
+    {
+      "task_index": 95,
+      "episode": 9139,
+      "task_start": 34,
+      "stage": 4,
+      "stage_start": 109,
+      "block_goal_distance": 0.19958709575856398,
+      "success": true
+    }
+  ]
+}

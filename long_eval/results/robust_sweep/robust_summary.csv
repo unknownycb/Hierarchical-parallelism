@@ -1,0 +1,5 @@
+radius,method,success_rate,successes,num_eval,steps_per_task,steps_success_only,subgoal_reach_g1,subgoal_reach_g2,subgoal_reach_g3,plan_time_s,wall_s,status
+0.0,hierarchical_no_physical_mse_high_noise_r0,74.0,74,100,48.28,30.905405405405407,0.29,0.12,0.01,34.53427093010396,1146.60296489764,ok
+2.0,hierarchical_no_physical_mse_high_noise_r2,71.0,71,100,51.53,33.08450704225352,0.28,0.09,0.02,33.6682404903695,1196.1660075252876,ok
+4.0,hierarchical_no_physical_mse_high_noise_r4,64.0,64,100,55.95,31.65625,0.16,0.07,0.01,32.589046095497906,1274.1324871191755,ok
+8.0,hierarchical_no_physical_mse_high_noise_r8,47.0,47,100,64.88,25.27659574468085,0.0,0.0,0.0,34.211767768487334,1465.2487646797672,ok

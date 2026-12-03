@@ -1,0 +1,40 @@
+[
+  {
+    "repair_horizon": 5,
+    "method": "hierarchical_no_physical_mse_high_noise_r0_repair_h5",
+    "success_rate": 60.0,
+    "successes": 60,
+    "num_eval": 100,
+    "steps_per_task": 54.66,
+    "steps_success_only": 26.35,
+    "subgoal_reach_g1": 0.26,
+    "subgoal_reach_g2": 0.03,
+    "subgoal_reach_g3": 0.01,
+    "monitor_trigger_rate": 0.6,
+    "monitor_triggers_per_task": 2.99,
+    "repair_steps_per_task": 14.92,
+    "repair_plan_time_s": 189.21016853488982,
+    "plan_time_s": 34.024050464853644,
+    "wall_s": 1390.7106946362182,
+    "status": "ok"
+  },
+  {
+    "repair_horizon": 10,
+    "method": "hierarchical_no_physical_mse_high_noise_r0_repair_h10",
+    "success_rate": 63.0,
+    "successes": 63,
+    "num_eval": 100,
+    "steps_per_task": 54.05,
+    "steps_success_only": 28.6984126984127,
+    "subgoal_reach_g1": 0.26,
+    "subgoal_reach_g2": 0.06,
+    "subgoal_reach_g3": 0.01,
+    "monitor_trigger_rate": 0.6,
+    "monitor_triggers_per_task": 2.85,
+    "repair_steps_per_task": 21.44,
+    "repair_plan_time_s": 189.27981631364673,
+    "plan_time_s": 33.368140149861574,
+    "wall_s": 1402.992280605249,
+    "status": "ok"
+  }
+]

@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Model weights and data
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.zip
+*.tar
+*.tar.gz
+
+# Large experiment artifacts
+high_pre/runs/
+low_level/checkpoints/
+low_level/results/
+decoder/full/
+long_eval/logs/
+long_eval/results/**/frames/
+long_eval/results/**/videos*/
+long_eval/results/**/predictions.npz
+long_eval/videos*/
+long_eval/robust_sweep/
+long_eval/repair_sweep/
+
+# Media not used in the source repository
+*.mp4
+*.avi
+*.mov
+*.gif
+
+# Local metadata / archive
+.superpowers/
+LEAP_archive_*/
+*.log
+*.pid
